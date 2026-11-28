@@ -1,4 +1,0 @@
-TRM,latitude,longitude,requested_year_start,requested_year_end,successful_years,n_days,status,error,attempts,http_status,raw_path,extract_path,downloaded_at
-068104,54.89312318096525,-111.45498065103772,2006,2006,2006,365,success,,1,200,data/raw/weather/daymet/raw_responses/068104.txt,data/raw/weather/daymet/extracts/068104.csv,2026-11-06T18:17:30.496044+00:00
-069104,54.980415820780514,-111.45501490861848,2006,2006,2006,365,success,,1,200,data/raw/weather/daymet/raw_responses/069104.txt,data/raw/weather/daymet/extracts/069104.csv,2026-11-06T18:17:31.858865+00:00
-071104,55.15529884368602,-111.468239944043,2006,2006,2006,365,success,,1,200,data/raw/weather/daymet/raw_responses/071104.txt,data/raw/weather/daymet/extracts/071104.csv,2026-11-06T18:17:33.187315+00:00
