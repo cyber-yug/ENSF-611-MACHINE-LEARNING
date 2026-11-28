@@ -1,0 +1,4 @@
+TRM,latitude,longitude,role,n_train_fires,selection_reason
+028085,51.40199200992793,-115.0562749029485,activity,317,"Activity-core township: role=activity, 317 training-era fires (highest count in the approved 76). Tests a high-activity foothills cell."
+023115,50.96574215187824,-115.46814343527257,negative_ring,0,"Zero-fire neighbour: role=negative_ring, 0 training-era and 0 full-history fires. Tests that empty townships still receive weather."
+022085,50.87748815674247,-115.04016752700744,negative_ring,1,"Low-activity neighbour: role=negative_ring, 1 training-era fire. Tests a ring township that is neither core nor zero-fire."

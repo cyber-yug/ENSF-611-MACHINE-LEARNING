@@ -1,0 +1,27 @@
+{
+  "TRM": "071104",
+  "requested_latitude": 55.15529884368602,
+  "requested_longitude": -111.468239944043,
+  "extraction": "nearest_1km_daymet_grid_cell",
+  "not_a_township_average": true,
+  "header_lines": [
+    "Latitude: 55.155299  Longitude: -111.46824",
+    "X & Y on Lambert Conformal Conic: -710886.83 1400127.37",
+    "Tile: 12995",
+    "Elevation: 665 meters",
+    "All years; all variables; Daymet Software Version 4.0",
+    "How to cite: Thornton; M.M.; R. Shrestha; Y. Wei; P.E. Thornton; S-C. Kao; and B.E. Wilson. 2022. Daymet: Daily Surface Weather Data on a 1-km Grid for North America; Version 4 R1. ORNL DAAC; Oak Ridge; Tennessee; USA. https://doi.org/10.3334/ORNLDAAC/2129"
+  ],
+  "metadata": {
+    "Latitude": "55.155299  Longitude: -111.46824",
+    "X & Y on Lambert Conformal Conic": "-710886.83 1400127.37",
+    "Tile": "12995",
+    "Elevation": "665 meters",
+    "How to cite": "Thornton; M.M.; R. Shrestha; Y. Wei; P.E. Thornton; S-C. Kao; and B.E. Wilson. 2022. Daymet: Daily Surface Weather Data on a 1-km Grid for North America; Version 4 R1. ORNL DAAC; Oak Ridge; Tennessee; USA. https://doi.org/10.3334/ORNLDAAC/2129"
+  },
+  "validation_issues": [],
+  "daymet_software_version": "4.0",
+  "dataset_release": "Version 4 R1",
+  "dataset_doi": "10.3334/ORNLDAAC/2129",
+  "dataset_citation": "Thornton; M.M.; R. Shrestha; Y. Wei; P.E. Thornton; S-C. Kao; and B.E. Wilson. 2022. Daymet: Daily Surface Weather Data on a 1-km Grid for North America; Version 4 R1. ORNL DAAC; Oak Ridge; Tennessee; USA. https://doi.org/10.3334/ORNLDAAC/2129"
+}
